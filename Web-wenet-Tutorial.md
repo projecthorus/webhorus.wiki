@@ -40,7 +40,7 @@ Configuring
    ![eb5de657edcc497a8faf9821e9bfe1cc](https://github.com/user-attachments/assets/a71a5dff-e15b-4526-bd99-275ff167ac68)
 6. A pop up will open asking to select your RTL-SDR. Select the SDR and click connect. 
    ![88d48d6b76184f518a6695a17a5ba5cb](https://github.com/user-attachments/assets/494afa58-15f5-4c88-8e81-7f2b0cb08272)
-7. Adjust the RTL Gain as high as you can without the dBFS meter reaching more than -5 dBFS. If it goes beyond -5 dBFS then the bar will turn red and you may have reception issues. Keep the bar green.
+7. RTL-SDR gain can usually be left configured for AGC (all the way to the left). The dBFS meter should not read more than -5 dBFS. If it goes beyond -5 dBFS then the bar will turn red and you may have reception issues and you may need to manually configure the RTL-SDR gain value.
    ![942afcbe1bd84c07b5e3cc3dbe5e1cd8](https://github.com/user-attachments/assets/76dedcfc-3731-409f-a6e0-1785dff659c1)
 8. You can then switch to the receive tab to see the data being received!
    ![a10f6c7b98674e6d9be464701bfdff72](https://github.com/user-attachments/assets/3168db55-76c5-4949-827f-f7901ecbd0dd)
