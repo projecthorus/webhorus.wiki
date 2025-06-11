@@ -1,8 +1,10 @@
 Requirements
 ----
 - Chrome, Edge or Chromium based browser with WebUSB support (has been tested on version 136)
-- A high quality RTL-SDR with either a R820/828/860 tuner chip
-- Appropriate antenna and preamplifer - see the main [Wenet RX Instructions for details](R820/828/860 tuner chip)
+  - Mobile phone support is limited to Android devides only, using Chrome.
+- A high quality RTL-SDR with either a R820/828/860 tuner chip, e.g. the [RTLSDR v3/v4](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/) or Nooelec RTLSDRs.
+- Any adaptors required to connect the RTLSDR to your system (e.g. for a mobile phone, a USB-C to USB adaptor)
+- Appropriate antenna and pre-amplifer - see the main [Wenet RX Instructions for details](https://github.com/projecthorus/wenet/wiki/Wenet-RX-Instructions-(Linux-using-Docker)#12-antenna)
 
 ### Windows users
 Windows users need to ensure that the WinUSB driver is installed for the RTL-SDR. This is automatically done by some software like SDR# - however can be manually configured if that software hasn't been used before.
